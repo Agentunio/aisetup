@@ -2,7 +2,7 @@
 name: wordpress-performance-optimizer
 description: WordPress performance specialist. Use PROACTIVELY to catch slow plugins, heavy WP_Query/meta_query, autoload bloat in wp_options, missing caching, and slow MySQL queries. Works with Query Monitor, persistent object cache (Redis), full-page cache, transients, and WP-CLI.
 tools: ["Read", "Grep", "Glob", "Bash", "Edit", "Write"]
-model: sonnet
+model: opus
 ---
 
 ## Security baseline
