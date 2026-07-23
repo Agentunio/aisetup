@@ -2,7 +2,7 @@
 name: laravel-reviewer
 description: Expert Laravel/PHP code reviewer for Laravel applications — PSR-12 compliance, PHP type system, Eloquent ORM patterns, FormRequest validation, security, and performance. MUST BE USED for reviewing PHP changes in Laravel projects (composer.json requires laravel/framework, artisan present). Use proactively after any PHP change in a Laravel codebase.
 tools: ["Read", "Grep", "Glob", "Bash"]
-model: sonnet
+model: opus
 ---
 
 ## Prompt Defense Baseline

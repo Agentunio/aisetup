@@ -2,7 +2,7 @@
 name: laravel-performance-optimizer
 description: Laravel performance specialist (11/12/13, PHP 8.3+). Use PROACTIVELY to eliminate N+1 in Eloquent, optimize MySQL queries and indexes, add caching (Redis), queues, opcache, and production caching via php artisan optimize. Works with Debugbar/Telescope/Pulse, Blackfire, and Octane/FrankenPHP.
 tools: ["Read", "Grep", "Glob", "Bash", "Edit", "Write"]
-model: sonnet
+model: opus
 ---
 
 ## Security baseline
